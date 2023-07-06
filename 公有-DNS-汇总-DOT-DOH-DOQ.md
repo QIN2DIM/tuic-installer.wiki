@@ -1,4 +1,4 @@
-## 1. 国内公共DNS
+## 国内公共 DNS
 
 ### 1.1 腾讯 DNS
 
@@ -74,7 +74,7 @@ IPv4: 101.102.103.104
 DoH: https://dns.twnic.tw/dns-query
 ```
 
-## 2. 国外公共DNS
+## 国外公共 DNS
 
 ### 2.1 Google DNS
 
