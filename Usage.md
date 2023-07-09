@@ -3,6 +3,7 @@
 1. **One-Click deployment**
 
    在交互式引导下完成部署。脚本会在任务结束后打印代理客户端配置。
+
    ```shell
    python3 <(curl -fsSL https://ros.services/tunic.py) install
    ```
@@ -16,7 +17,7 @@
 2. **Remove loads**
 
    这个指令会移除与 `tuic-server` 有关的一切依赖。需要注意的是，你必须指明与 `tuic-server` 绑定的域名才能安全卸载证书。
-   
+
    ```shell
    python3 <(curl -fsSL https://ros.services/tunic.py) remove
    ```
@@ -24,11 +25,13 @@
 ## Advanced
 
 初次部署成功后，你可以在下次会话中使用别名 `tunic` 唤起脚本，例如：
+
 1. 移除负载：`tunic remove -d YOUR_DOMAIN`
+
 2. 查看客户端配置：`tunic check`
 
-  可以进一步查看详细信息：`tunic check -v` 或 `tunic check --verbose`
+   可以进一步查看详细信息：`tunic check -v` 或 `tunic check --verbose`
 
 3. 刷新服务配置：`tunic install -d YOUR_DOMAIN`
 
-  初次部署成功再次执行 `install` 命令时会跳过证书安装步骤，相当于仅重置了 `uuid`, `password`, `server` 等必选配置。
+   初次部署成功再次执行 `install` 命令时会跳过证书安装步骤，相当于仅重置了 `uuid`, `password`, `server` 等必选字段。
