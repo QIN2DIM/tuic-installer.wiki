@@ -24,11 +24,11 @@
 ## Advanced
 
 初次部署成功后，你可以在下次会话中使用别名 `tunic` 唤起脚本，例如：
-- 移除负载：`tunic remove -d YOUR_DOMAIN`
-- 查看客户端配置：`tunic check`
+1. 移除负载：`tunic remove -d YOUR_DOMAIN`
+2. 查看客户端配置：`tunic check`
 
   可以进一步查看详细信息：`tunic check -v` 或 `tunic check --verbose`
 
-- 刷新服务配置：`tunic install -d YOUR_DOMAIN`
+3. 刷新服务配置：`tunic install -d YOUR_DOMAIN`
 
   初次部署成功再次执行 `install` 命令时会跳过证书安装步骤，相当于仅重置了 `uuid`, `password`, `server` 等必选配置。
