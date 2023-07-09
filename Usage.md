@@ -30,7 +30,11 @@
 
 2. 查看客户端配置：`tunic check`
 
-   可以进一步查看详细信息：`tunic check -v` 或 `tunic check --verbose`
+   可以通过添加可选字段过滤输出，例如 `--nekoray`, `--clash`。CLI可以识别任意长度的命名空间（与 docker CLI 操作镜像 ID 类似）
+    - `tunic check --neko` 等价于 `tunic check --nekoray`
+    - `tunic check --clash`
+  
+
 
 3. 刷新服务配置：`tunic install -d YOUR_DOMAIN`
 
